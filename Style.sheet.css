@@ -1,0 +1,26 @@
+#Mainheader{
+    background-color: #542583; 
+    color:#FFFFFF; font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; font-weight: 300px;
+    padding-left: 28px; padding-bottom: 5px; padding-top: 5px;
+}
+
+
+
+.paragrah{
+    
+    background-color: #F0EAF7;
+    color:#444444;
+    padding-bottom: 80px; padding-top: 5px; padding-left: 10px;
+    
+
+}
+
+.section{
+     background-color:#FFFFFF;
+     border: 20px;
+}
+   .Hobbies{
+    background-color: #F0EAF7;
+    color: #444444;
+    padding-top: 10px; padding-bottom: 25px;
+   }
