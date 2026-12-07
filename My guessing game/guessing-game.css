@@ -1,0 +1,47 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: blue;
+    color: white;
+    justify-content: center;
+    align-items: center;   
+}
+
+h1{
+    text-align: center;
+    font-family: arial;
+}
+div{
+    text-align: center;
+    background-color: white;
+    color: black;
+     width: fit-content;
+     padding: 20px; padding-bottom: 25px;
+     border-radius: 20px;
+     margin-left: 513px; margin-top: 30px;
+                     
+}
+#Instruction{
+    font-family: cursive;
+    font-size: 15px;
+}
+
+#Hint{
+    font-size: 13px;
+    font-family: arial ;
+}
+
+button{
+    background-color: blue;
+    border: 0;
+    padding: 5px; padding-left: 8px; padding-right: 8px;
+    border-radius: 4px;
+    color: white;
+}
+input{
+    padding: 3px;
+}
+#tries{
+    font-family: arial;
+    font-size: 14px;
+}
